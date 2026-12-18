@@ -1,0 +1,14 @@
+{
+  "name": "NeonNether",
+  "version": "0.3.0",
+  "protocol": 2,
+  "min_version": "0.3.0",
+  "published": "2026-12-18",
+  "notes": "HUD em cartões por jogador, efeito de despertar, XP ajustada para grupos e aviso de atualização",
+  "macos_arm64": {
+    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.3.0/NeonNether_v0.3.0.dmg",
+    "sha256": "f6c887c861c9e64b62d4d442c55b8cd7250ac8a1be7f291b2ec14cf4863f7c0e",
+    "size": 35747174,
+    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.3.0"
+  }
+}
