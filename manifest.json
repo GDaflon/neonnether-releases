@@ -10,5 +10,11 @@
     "sha256": "f6c887c861c9e64b62d4d442c55b8cd7250ac8a1be7f291b2ec14cf4863f7c0e",
     "size": 35747174,
     "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.3.0"
+  },
+  "windows_x86_64": {
+    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.3.0/NeonNether-Windows-x64-v0.3.0.zip",
+    "sha256": "cbdde79f3b950b8215cd48ab9f1f78ec73e0936b52665d70944955eb7c22adc0",
+    "size": 35332956,
+    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.3.0"
   }
 }
