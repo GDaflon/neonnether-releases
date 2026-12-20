@@ -1,20 +1,20 @@
 {
   "name": "NeonNether",
-  "version": "0.3.0",
-  "protocol": 2,
-  "min_version": "0.3.0",
-  "published": "2026-12-18",
-  "notes": "HUD em cartões por jogador, efeito de despertar, XP ajustada para grupos e aviso de atualização",
+  "version": "0.5.0",
+  "protocol": 3,
+  "min_version": "0.5.0",
+  "published": "2026-12-20",
+  "notes": "Expedição de 3 regiões com Refúgio, rota, maldições, eventos cooperativos e Modo Infinito; estabilização: volta online sem trocar herói, recompensas sem contagem dupla, dificuldade no lobby, portal numa tela, temas dos guardiões, golpes que respeitam parede e mais desempenho",
   "macos_arm64": {
-    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.3.0/NeonNether_v0.3.0.dmg",
-    "sha256": "f6c887c861c9e64b62d4d442c55b8cd7250ac8a1be7f291b2ec14cf4863f7c0e",
-    "size": 35747174,
-    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.3.0"
+    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.5.0/NeonNether_v0.5.0.dmg",
+    "sha256": "1a631f3a8eafe43b3c819612ea0015b21dab8e3568f6cb8c839a96e44c3d2e01",
+    "size": 34206841,
+    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.5.0"
   },
   "windows_x86_64": {
-    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.3.0/NeonNether-Windows-x64-v0.3.0.zip",
-    "sha256": "cbdde79f3b950b8215cd48ab9f1f78ec73e0936b52665d70944955eb7c22adc0",
-    "size": 35332956,
-    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.3.0"
+    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.5.0/NeonNether-Windows-x64-v0.5.0.zip",
+    "sha256": "0f1fcab0c4e3158d7786a0fb215ef6ddac3df5be8891786f04fef62f7f487c0d",
+    "size": 36194979,
+    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.5.0"
   }
 }
