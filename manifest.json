@@ -1,20 +1,20 @@
 {
   "name": "NeonNether",
-  "version": "0.6.0",
-  "protocol": 5,
-  "min_version": "0.6.0",
-  "published": "2026-12-24",
-  "notes": "Builds de verdade para os quatro heróis (três direções, talentos próprios e evoluções com dois caminhos), uma raça por região com 12 inimigos novos e invasores, arte nova de heróis, inimigos e chefes, tela inicial e menus novos, mais fluidez em tela cheia, sozinho mais justo, online mais firme e registro completo da partida. Não conecta com a 0.5.0: todos na sala precisam atualizar.",
+  "version": "0.7.0",
+  "protocol": 6,
+  "min_version": "0.7.0",
+  "published": "2026-12-25",
+  "notes": "Doze classes de herói com aparência própria, Kael tanque de perto, tela de cada um no próprio herói no online, mapas da Expedição refeitos, chefes, mini-chefes e inimigos novos, mais caminhos, relíquias e maldições novas. Seu progresso é copiado sozinho para a pasta NeonNether. Não conecta com a 0.6.0: todos na sala precisam atualizar.",
   "macos_arm64": {
-    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.6.0/NeonNether_v0.6.0.dmg",
-    "sha256": "b656d1c6de543afd252acc7ae2b128ef44909e8943dc57f8987d1eae9d10d450",
-    "size": 36271193,
-    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.6.0"
+    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.7.0/NeonNether_v0.7.0.dmg",
+    "sha256": "93f8a824386c2ef57b32358f2b84cfe3220945f77b0cc39718d95bdc1a0bd8a7",
+    "size": 39472229,
+    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.7.0"
   },
   "windows_x86_64": {
-    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.6.0/NeonNether-Windows-x64-v0.6.0.zip",
-    "sha256": "59d6ab96b84b482d542a2a606e8baf95ee54206bff58e1ef2a54fee34ab9e1b4",
-    "size": 38249432,
-    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.6.0"
+    "url": "https://github.com/GDaflon/neonnether-releases/releases/download/v0.7.0/NeonNether-Windows-x64-v0.7.0.zip",
+    "sha256": "e9e8885c38c13d89065cd4d9985309ef6b1ddc2810bd96a4116ccc91a69b5000",
+    "size": 41390627,
+    "page": "https://github.com/GDaflon/neonnether-releases/releases/tag/v0.7.0"
   }
 }
