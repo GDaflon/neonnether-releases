@@ -4,7 +4,7 @@ Versões do NeonNether para jogar (sem código): os pacotes ficam nas [Releases]
 
 | Plataforma | Baixar a versão mais recente |
 | --- | --- |
-| macOS (chip Apple, M1 em diante) | [NeonNether_v0.6.0.dmg](https://github.com/GDaflon/neonnether-releases/releases/download/v0.6.0/NeonNether_v0.6.0.dmg) |
-| Windows 10 e 11 (64 bits) | [NeonNether-Windows-x64-v0.6.0.zip](https://github.com/GDaflon/neonnether-releases/releases/download/v0.6.0/NeonNether-Windows-x64-v0.6.0.zip) |
+| macOS (chip Apple, M1 em diante) | [NeonNether_v0.7.0.dmg](https://github.com/GDaflon/neonnether-releases/releases/download/v0.7.0/NeonNether_v0.7.0.dmg) |
+| Windows 10 e 11 (64 bits) | [NeonNether-Windows-x64-v0.7.0.zip](https://github.com/GDaflon/neonnether-releases/releases/download/v0.7.0/NeonNether-Windows-x64-v0.7.0.zip) |
 
 Como instalar em cada sistema: veja a descrição da [versão mais recente](https://github.com/GDaflon/neonnether-releases/releases/latest).
